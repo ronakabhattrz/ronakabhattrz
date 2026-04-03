@@ -27,4 +27,50 @@ I'm a passionate software engineer with deep experience in **Ruby on Rails** and
 - **DevOps & Deployment**: Heroku, AWS, VFS
 - **Version Control**: Git (GitHub, Bitbucket, GitLab), Git Flow
 - **APIs & Integrations**: Stripe, Mercado Pago, HelloSign, ConvertKit, etc.
-- **Developme
+- **Development Practices**: Agile, SCRUM, TDD
+- **Others**: Open Source Contributor, Freelance Projects
+
+---
+
+### 📌 Projects & Work
+
+- 🔭 Explore my freelance work on **[Upwork](https://www.upwork.com/freelancers/~012a850ee7999e38f5)**
+- 🌱 Currently learning **Node.js** and **React Native**
+- 💬 Ask me anything about **Ruby on Rails** or general software development
+- 💼 Open for freelance opportunities – feel free to DM me!
+- ❤️ I love working with ![Ruby](https://img.shields.io/badge/-Ruby-CC342D?style=flat-square&logo=ruby&logoColor=white)
+
+---
+
+### 🛠 Tech Stack Badges
+
+![Ruby on Rails](https://img.shields.io/badge/-Ruby%20on%20Rails-CC0000?style=flat-square&logo=ruby-on-rails&logoColor=white)
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
+![Heroku](https://img.shields.io/badge/-Heroku-430098?style=flat-square&logo=heroku&logoColor=white)
+![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+---
+
+### 📊 GitHub Stats
+
+<a href="https://github.com/ronakabhattrz">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ronakabhattrz&theme=dark&hide_langs_below=1" />
+</a>
+
+![Github Stats](https://github-readme-stats.vercel.app/api?username=ronakabhattrz&show_icons=true&title_color=fff&icon_color=79ff97&text_color=9f9f9f&bg_color=151515&count_private=true&include_all_commits=true)
+
+---
+
+### ☕ Support My Work
+
+[![PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://www.paypal.me/ronakbhattrz/10)
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/ronakabhattrz)
+
+---
+
+<p align="center">Proud Developer from 🇮🇳 India</p>
